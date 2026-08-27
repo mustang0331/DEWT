@@ -1,0 +1,5 @@
+# Host-side tracker (Jetson). Install inside a venv.
+ultralytics
+opencv-python
+numpy
+pyserial

@@ -1,0 +1,27 @@
+# Local history archive - not for publishing.
+# Also holds third-party CAD for the printed parts, which is not ours to redistribute.
+Outdated/
+
+# Editor / assistant config - contains local hostnames and paths
+.vscode/
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Model weights (auto-downloaded by ultralytics) and TensorRT engines
+models/*.pt
+*.engine
+
+# CAD and toolpaths - never commit these
+*.stl
+*.3mf
+*.gcode
+*.zip
+
+# OneDrive / OS noise
+desktop.ini
+Thumbs.db

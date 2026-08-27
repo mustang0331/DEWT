@@ -1,0 +1,5 @@
+# Optional - only needed for the experiments in voice/.
+# faster-whisper is a heavy install; skip this file unless you want voice control.
+sounddevice
+vosk
+faster-whisper
